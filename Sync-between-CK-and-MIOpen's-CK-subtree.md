@@ -1,7 +1,7 @@
 ## ```CK``` Protected Branches
 ### ```CK::master``` 
-* ```CK::master``` contains stable changes\
-* ```CK::master``` can only be updated by opening a PR from ```CK::develop```\
+* ```CK::master``` contains stable changes
+* ```CK::master``` can only be updated by opening a PR from ```CK::develop```
 * Don't squash commit history when merging PR from ```CK::develop``` into ```CK::master```
 
 ### ```CK::develop``` 
