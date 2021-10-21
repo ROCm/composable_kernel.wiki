@@ -28,9 +28,11 @@
   * ```git subtree pull --prefix src/composable_kernel/ git@github.com:ROCmSoftwarePlatform/composable_kernel.git master --squash```
 
 
-## Development Process
+## Development process
 ### Option 1 (preferred): Develop in ```CK``` first, then upstream to ```MIOpen```
+* Branch off ```CK::develop```
 ### Option 2: Develop in ```MIOpen``` first, then downstream to ```CK```
+* Branch off ```MIOpen::develop``` and merge ```MIOpen::CK_upstream```
 
 
 [
