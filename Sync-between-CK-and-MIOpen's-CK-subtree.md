@@ -45,7 +45,7 @@
 
 ## Option 2: Develop in ```MIOpen``` first, then downstream to ```CK```
 * Create a new branch (e.g. ```MIOpen::xxx_feature```) from ```MIOpen::develop```
-* Develop in ```MIOpen::xxx_feature```. Create PR from ```MIOpen::yyy_feature``` into ```MIOpen::develop```, and merge (OK to squash)
+* Develop in ```MIOpen::xxx_feature```. Create PR from ```MIOpen::xxx_feature``` into ```MIOpen::develop```, and merge (OK to squash)
 * Sync your changes downstream. Follow instructions in "How to Sync | Preparation" and "How to Sync | Sync Downstream"
 
 [
