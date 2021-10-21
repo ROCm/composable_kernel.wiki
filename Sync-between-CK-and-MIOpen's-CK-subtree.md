@@ -25,10 +25,10 @@
 * Create PR from ```MIOpen::develop``` into ```MIOpen::CK_upstream```, and merge (No squash, to keep commit history)
 
 ## Sync Upstream: from ```CK::master``` to ```MIOpen::CK_upstream```
-* Create a new branch (e.g. ```MIOpen::CK_upstream_20210101```) from ```MIOpen::CK_upstream```
-* git subtree pull ```MIOpen::CK_upstream_20211021``` from ```CK::master```
+* Create a new branch (e.g. ```MIOpen::CK_upstream_zzz```) from ```MIOpen::CK_upstream```
+* git subtree pull ```MIOpen::CK_upstream_zzz``` from ```CK::master```
   * ```git subtree pull --prefix src/composable_kernel/ git@github.com:ROCmSoftwarePlatform/composable_kernel.git master --squash```
-* Create PR from ```MIOpen::CK_upstream_20211021``` into ```MIOpen::CK_upstream```, and merge (No squash, to keep commit history)
+* Create PR from ```MIOpen::CK_upstream_zzz``` into ```MIOpen::CK_upstream```, and merge (No squash, to keep commit history)
 
 ## Sync Downstream: from ```MIOpen::CK_upstream``` to ```CK::develop```
 * Merge ```MIOpen::develop``` into ```MIOpen::CK_upstream```
