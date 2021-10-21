@@ -23,5 +23,6 @@
 ### Option 2: Develop in ```MIOpen``` first, then downstream to ```CK```
 
 
-
-![ck_and_miopen_branch drawio](https://user-images.githubusercontent.com/22615726/134219357-abd23af6-48ce-4fcf-8074-c2a65a9f7a34.png)
+[
+![ck_and_miopen_branch drawio](https://user-images.githubusercontent.com/22615726/138200791-f5dc8da8-a214-4442-8d21-95d15133b194.png)
+](url)
