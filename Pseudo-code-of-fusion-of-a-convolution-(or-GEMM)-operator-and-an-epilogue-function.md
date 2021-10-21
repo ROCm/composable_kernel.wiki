@@ -38,7 +38,7 @@ __global__ void implicit_gemm_forward_convolution(InDesc in_desc,
 ```
 
 
-## Execute a GEMM operator on GPU
+## Execute a GEMM operator on GPU, with an epilogue element-wise operator applied to C matrix
 ```cpp
 
 template <typename AGridDesc,
