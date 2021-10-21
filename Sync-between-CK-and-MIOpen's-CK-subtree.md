@@ -1,19 +1,17 @@
 ## Protected Branches for syncing
-### ```CK``` Branches
-#### ```CK::master``` 
+### ```CK::master``` 
 * ```CK::master``` contains stable changes
 * ```CK::master``` can only be updated by opening a PR from ```CK::develop```
 * Don't squash commit history when merging PR from ```CK::develop``` into ```CK::master```
 
-#### ```CK::develop``` 
+### ```CK::develop``` 
 * ```CK::develop``` contains latest changes
 * All ```CK::yyy_feature``` PRs should go into ```CK::develop```
   * It's OK to squash commit history when merging PR ```CK::yyy_feature``` into ```CK::develop```
 * All ```CK::miopen_downstream-xxx_feature``` PRs should go into ```CK::develop```
   * Don't squash commit history when merging ```CK::miopen_downstream-xxx_feature``` PR into ```CK::develop```
 
-### ```MIOpen``` Branches
-#### ```MIOpen::CK_upstream```
+### ```MIOpen::CK_upstream```
 * ```MIOpen::CK_upstream``` contains the latest commits from ```CK::master``` and ```MIOpen::develop```. So when you upstream a ```CK``` feature into ```MIOpen```, your branch should merge ```MIOpen::CK_upstream```
 
 
