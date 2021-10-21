@@ -39,13 +39,13 @@
 
 # Development Process
 ## Option 1 (preferred): Develop in ```CK``` first, then upstream to ```MIOpen```
-* Create a new branch (e.g. ```CK::yyy_feature```) from ```CK::develop```, and develop in ```CK::yyy_feature```
-* Create PR from ```CK::yyy_feature``` into ```CK::develop```
+* Create a new branch (e.g. ```CK::yyy_feature```) from ```CK::develop```
+* Develop in ```CK::yyy_feature``. Create PR from ```CK::yyy_feature``` into ```CK::develop```, and merge (OK to squash)
 * Sync your changes upstream. Follow instructions in "How to Sync | Preparation" and "How to Sync | Sync Upstream"
 
 ## Option 2: Develop in ```MIOpen``` first, then downstream to ```CK```
-* Create a new branch (e.g. ```MIOpen::xxx_feature```) from ```MIOpen::develop```, and develop in ```MIOpen::xxx_feature```
-* Create PR from ```MIOpen::yyy_feature``` into ```MIOpen::develop```
+* Create a new branch (e.g. ```MIOpen::xxx_feature```) from ```MIOpen::develop```
+* Develop in ```MIOpen::xxx_feature```. Create PR from ```MIOpen::yyy_feature``` into ```MIOpen::develop```, and merge (OK to squash)
 * Sync your changes downstream. Follow instructions in "How to Sync | Preparation" and "How to Sync | Sync Downstream"
 
 [
