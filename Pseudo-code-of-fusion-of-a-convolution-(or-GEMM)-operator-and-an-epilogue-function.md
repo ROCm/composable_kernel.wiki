@@ -40,6 +40,7 @@ __global__ void implicit_gemm_forward_convolution(InDesc in_desc,
 
 ## Execute a GEMM operator on GPU
 ```cpp
+
 template <typename AGridDesc,
           typename BGridDesc,
           typename CGridDesc,
@@ -103,13 +104,14 @@ struct GridwiseGEMM
         // instatiate BlockwiseTensorSliceTransfer operator for A/B block matrix
         // tile with parameters:
         //     Source/Destination matrix descriptor types, "Source" is in global
-        //     memory, "Destination" is in shared memory Slicing window sizes
+        //         memory, "Destination" is in shared memory Slicing window sizes
         //     Source/Destination matrix datatypes
         //     other low level optimization parameters
         // construct BlockwiseTensorSliceTransfer operator with
         //     Starting coordinate of source slice windwow ({block_m_begin, 0}) in A
-        //     global matrix (in global memory) Starting coordinate of destiation
-        //     slice windwow ({0, 0}) in A block tile matrix (in shared memory)
+        //         global matrix (in global memory)
+        //     Starting coordinate of destiation slice windwow ({0, 0}) in A block tile matrix
+        //         (in shared memory)
         auto a_blockwise_transfer = BlockwiseTensorSliceTransfer<decltype(a_grid_desc),
                                                                  decltype(a_block_desc),
                                                                  Sequence<KPerBlock, MPerBlock>,
@@ -165,13 +167,14 @@ struct GridwiseGEMM
 
         // instantiate C thread tensor transfer operator
         //     Source/Destination tensor descriptor types, "Source" is in register,
-        //     "Destination" is in global memory Slicing window sizes
+        //         "Destination" is in global memory Slicing window sizes
         //     Source/Destination tensor datatypes
         //     other low level optimization parameters
         // construct ThreadwiseTensorSliceTransfer operator with
-        //     Starting coordinate of source slice windwow ({0, 0, ...}) in C thread
-        //     tensor (in register) Starting coordinate of destiation slice windwow
-        //     ({0, 0, ...}) in C global matrix (in global memory)
+        //     Starting coordinate of source slice windwow ({0, 0, ...})
+        //         in C thread tensor (in register)
+        //     Starting coordinate of destiation slice windwow ({0, 0, ...})
+        //         in C global matrix (in global memory)
         auto threadwise_transfer = ThreadwiseTensorSliceTransfer<...>{...};
 
         threadwise_transfer.Run(c_thread_desc, c_thread_buffer, c_grid_desc, p_c_grid);
