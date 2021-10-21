@@ -21,7 +21,7 @@
 ## Sync ```CK``` and ```MIOpen```
 * Update ```CK::master```
   * Merge CK PRs into ```CK::develop``` (OK to squash)
-  * Create PR from ```CK::develop``` ```CK::master``` and merge (No squash, to keep commit history)
+  * Create PR from ```CK::develop``` into ```CK::master``` and merge (No squash, to keep commit history)
 * Update ```MIOpen::CK_upstream```
   * Create PR from ```MIOpen::develop``` into ```CK::upstream``` and merge (No squash, to keep commit history)
 * Sync
