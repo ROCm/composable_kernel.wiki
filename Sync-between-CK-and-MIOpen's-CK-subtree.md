@@ -1,4 +1,4 @@
-## Protected Branches for syncing
+# Protected Branches for syncing
 ### ```CK::master``` 
 * ```CK::master``` contains stable changes
 * ```CK::master``` can only be updated by opening a PR from ```CK::develop```
@@ -14,7 +14,7 @@
 ### ```MIOpen::CK_upstream```
 * ```MIOpen::CK_upstream``` contains the latest commits from ```CK::master``` and ```MIOpen::develop```. So when you upstream a ```CK``` feature into ```MIOpen```, your branch should merge ```MIOpen::CK_upstream```
 
-
+# How to Sync
 ## Preparation for syncing
 ### Update ```CK::master```
 * Merge CK PRs into ```CK::develop``` (OK to squash)
@@ -37,12 +37,16 @@
 * Create PR from ```CK::miopen_downstream_xxx_feature``` into ```CK::develop```, and merge (No squash, to keep commit history)
 
 
-## Development process
-### Option 1 (preferred): Develop in ```CK``` first, then upstream to ```MIOpen```
-* Branch off ```CK::develop```
-### Option 2: Develop in ```MIOpen``` first, then downstream to ```CK```
-* Branch off ```MIOpen::develop``` and merge ```MIOpen::CK_upstream```
+# Development Process
+## Option 1 (preferred): Develop in ```CK``` first, then upstream to ```MIOpen```
+* Create a new branch (e.g. ```CK::yyy_feature```) from ```CK::develop```, and develop in ```CK::yyy_feature```
+* Create PR from ```CK::yyy_feature``` into ```CK::develop```
+* Sync your changes upstream. Refer to "How to Sync | Sync Upstream"
 
+## Option 2: Develop in ```MIOpen``` first, then downstream to ```CK```
+* Create a new branch (e.g. ```MIOpen::xxx_feature```) from ```MIOpen::develop```, and develop in ```MIOpen::xxx_feature```
+* Create PR from ```MIOpen::yyy_feature``` into ```MIOpen::develop```
+* Sync your changes downstream. Refer to "How to Sync | Sync Downstream"
 
 [
 ![ck_and_miopen_branch drawio](https://user-images.githubusercontent.com/22615726/138200791-f5dc8da8-a214-4442-8d21-95d15133b194.png)
