@@ -1,4 +1,4 @@
-# Transform a forward convolution operator into a GEMM operator
+## Transform a forward convolution operator into a GEMM operator
 ```cpp
 template <typename InDesc,
           typename WeiDesc,
@@ -38,7 +38,7 @@ __global__ void implicit_gemm_forward_convolution(InDesc in_desc,
 ```
 
 
-# Execute a GEMM operator on GPU
+## Execute a GEMM operator on GPU
 ```cpp
 template <typename AGridDesc,
           typename BGridDesc,
