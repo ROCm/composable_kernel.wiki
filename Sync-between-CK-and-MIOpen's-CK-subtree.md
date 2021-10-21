@@ -15,7 +15,7 @@
 * ```MIOpen::CK_upstream``` contains the latest commits from ```CK::master``` and ```MIOpen::develop```. So when you upstream a ```CK``` feature into ```MIOpen```, your branch should merge ```MIOpen::CK_upstream```
 
 # How to Sync
-## Preparation for syncing
+## Preparation
 ### Update ```CK::master```
 * Merge CK PRs into ```CK::develop``` (OK to squash)
 * Create PR from ```CK::develop``` into ```CK::master```, and merge (No squash, to keep commit history)
@@ -41,12 +41,12 @@
 ## Option 1 (preferred): Develop in ```CK``` first, then upstream to ```MIOpen```
 * Create a new branch (e.g. ```CK::yyy_feature```) from ```CK::develop```, and develop in ```CK::yyy_feature```
 * Create PR from ```CK::yyy_feature``` into ```CK::develop```
-* Sync your changes upstream. Refer to "How to Sync | Sync Upstream"
+* Sync your changes upstream. Follow instructions in "How to Sync | Preparation" and "How to Sync | Sync Upstream"
 
 ## Option 2: Develop in ```MIOpen``` first, then downstream to ```CK```
 * Create a new branch (e.g. ```MIOpen::xxx_feature```) from ```MIOpen::develop```, and develop in ```MIOpen::xxx_feature```
 * Create PR from ```MIOpen::yyy_feature``` into ```MIOpen::develop```
-* Sync your changes downstream. Refer to "How to Sync | Sync Downstream"
+* Sync your changes downstream. Follow instructions in "How to Sync | Preparation" and "How to Sync | Sync Downstream"
 
 [
 ![ck_and_miopen_branch drawio](https://user-images.githubusercontent.com/22615726/138200791-f5dc8da8-a214-4442-8d21-95d15133b194.png)
