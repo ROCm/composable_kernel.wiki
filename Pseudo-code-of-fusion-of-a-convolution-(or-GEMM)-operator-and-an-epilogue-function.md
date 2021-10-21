@@ -40,7 +40,6 @@ __global__ void implicit_gemm_forward_convolution(InDesc in_desc,
 
 ## Execute a GEMM operator on GPU, with an epilogue element-wise operator applied to C matrix
 ```cpp
-
 template <typename AGridDesc,
           typename BGridDesc,
           typename CGridDesc,
@@ -78,7 +77,7 @@ struct GridwiseGEMM
         auto a_block_desc = make_naive_tensor_descriptor_packed(make_tupe(KPerBlock, MPeBlock));
         auto b_block_desc = make_naive_tensor_descriptor_packed(make_tupe(KPerBlock, NPeBlock));
 
-        // allocate shared memory
+        // allocate shared memory for A/B block matrix tile
         __shared__ p_a_block[a_block_desc.GetElementSpaceSize()];
         __shared__ p_b_block[b_block_desc.GetElementSpaceSize()];
 
@@ -131,7 +130,7 @@ struct GridwiseGEMM
             b_blockwise_transfer.RunWrite(b_block_desc, p_b_block);
         }
 
-        // 2-stageg pipeline blockwise GEMM
+        // 2-stage pipeline blockwise GEMM
         for(int k = 0; k < K; k += KPerBlock)
         {
             // move source slicing windows on A/B global matrix to next tile
@@ -149,7 +148,7 @@ struct GridwiseGEMM
 
             block_sync_shared_memory();
 
-            // write next A/B matix
+            // write next A/B matix into shared memory
             a_blockwise_transfer.RunWrite(a_block_desc, p_a_block);
             b_blockwise_transfer.RunWrite(b_block_desc, p_b_block);
         }
