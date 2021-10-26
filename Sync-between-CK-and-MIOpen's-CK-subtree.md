@@ -16,13 +16,14 @@
 
 # How to Sync
 ## Preparation
-### Update ```CK::master```
-* Merge CK PRs into ```CK::develop``` (OK to squash)
-* Create PR from ```CK::develop``` into ```CK::master```, and merge (No squash, to keep commit history)
-
 ### Update ```MIOpen::CK_upstream```
 * Merge MIOpen PRs into ```MIOpen::develop``` (OK to squash)
 * Create PR from ```MIOpen::develop``` into ```MIOpen::CK_upstream```, and merge (No squash, to keep commit history)
+* At this point, need to change sure ```MIOpen::develop``` and ```MIOpen::CK_upstream``` are the same! You can check using ```git diff develop CK_upstream```, the commits may be different.
+
+### Update ```CK::master```
+* Merge CK PRs into ```CK::develop``` (OK to squash)
+* Create PR from ```CK::develop``` into ```CK::master```, and merge (No squash, to keep commit history)
 
 ## Sync Upstream: from ```CK::master``` to ```MIOpen::CK_upstream```
 * Create a new branch (e.g. ```MIOpen::CK_upstream_zzz```) from ```MIOpen::CK_upstream```
