@@ -19,7 +19,7 @@
 ### Update ```MIOpen::CK_upstream```
 * Merge MIOpen PRs into ```MIOpen::develop``` (OK to squash)
 * Create PR from ```MIOpen::develop``` into ```MIOpen::CK_upstream```, and merge (No squash, to keep commit history)
-* At this point, need to change sure ```MIOpen::develop``` and ```MIOpen::CK_upstream``` are the same! You can check using ```git diff develop CK_upstream```, the commits of ```MIOpen::develop``` and ```MIOpen::CK_upstream``` may be different.
+* **At this point, need to change sure ```MIOpen::develop``` and ```MIOpen::CK_upstream``` are the same**! The commits of ```MIOpen::develop``` and ```MIOpen::CK_upstream``` may be different, but using ```git diff develop CK_upstream``` should show zero difference.
 
 ### Update ```CK::master```
 * Merge CK PRs into ```CK::develop``` (OK to squash)
