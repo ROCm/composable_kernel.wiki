@@ -30,19 +30,21 @@
 * Create a new branch (e.g. ```MIOpen::CK_upstream_zzz```) from ```MIOpen::CK_upstream```
 * git subtree pull ```MIOpen::CK_upstream_zzz``` from ```CK::master```
   * ```git subtree pull --prefix src/composable_kernel/ git@github.com:ROCmSoftwarePlatform/composable_kernel.git master --squash```
-* Create PR from ```MIOpen::CK_upstream_zzz``` into ```MIOpen::CK_upstream```, and merge (No squash, to keep commit history)
+  * Write down the ```CK``` commit you are pulling (e.g. ```CK::zzz_commit```).
+* Create PR from ```MIOpen::CK_upstream_zzz``` into ```MIOpen::CK_upstream```, specify ```CK::zzz_commit``` in your PR. Merge PR (No squash, to keep commit history)
 
 ## Sync Downstream: from ```MIOpen::CK_upstream``` to ```CK::develop```
 * Do "Preparation" stage
-* git subtree push ```MIOpen::CK_upstream``` into a CK branch (e.g. ```CK::miopen_downstream_xxx_feature```
+* git subtree push ```MIOpen::CK_upstream``` into a CK branch (e.g. ```CK::miopen_downstream_xxx_feature```)
   * ```git subtree push --prefix src/composable_kernel/ git@github.com:ROCmSoftwarePlatform/composable_kernel.git miopen_downstream_xxx_feature```
-* Create PR from ```CK::miopen_downstream_xxx_feature``` into ```CK::develop```, and merge (No squash, to keep commit history)
+  * Write down the ```MIOpen``` commit you are pushing from (e.g. ```MIOpen::xxx_commit```).
+* Create PR from ```CK::miopen_downstream_xxx_feature``` into ```CK::develop```, specify ```MIOpen::xxx_commit``` in your PR. Merge PR (No squash, to keep commit history)
 
 
 # Development Process
 ## Option 1 (preferred): Develop in ```CK``` first, then upstream to ```MIOpen```
 * Create a new branch (e.g. ```CK::yyy_feature```) from ```CK::develop```
-* Develop in ```CK::yyy_feature``. Create PR from ```CK::yyy_feature``` into ```CK::develop```, and merge (OK to squash)
+* Develop in ```CK::yyy_feature``. Create PR from ```CK::yyy_feature``` into ```CK::develop```. Merge PR (OK to squash)
 * Sync your changes upstream. Follow instructions in "How to Sync | Preparation" and "How to Sync | Sync Upstream"
 
 ## Option 2: Develop in ```MIOpen``` first, then downstream to ```CK```
