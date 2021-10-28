@@ -57,7 +57,7 @@ REPEAT=$4
 ./example_gemm_xdl.sh 0 0 0 1
 ```
 
-Result (clocked at 1087Mhz)
+Result (clocked at 1087Mhz, 133.5TF/s)
 ```
 a_m_k: dim 2, lengths {3840, 4096}, strides {4096, 1}
 b_k_n: dim 2, lengths {4096, 4096}, strides {1, 4096}
