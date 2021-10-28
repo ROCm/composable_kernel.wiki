@@ -12,7 +12,7 @@ docker run                                                                   \
 --group-add sudo                                                             \
 -w /root/workspace                                                           \
 -v ${PATH_TO_LOCAL_WORKSPACE}:/root/workspace                                \
-rocm/tensorflow:rocm4.1-tf1.15-dev                                           \
+rocm/tensorflow:rocm4.3.1-tf2.6-dev                                           \
 /bin/bash
 ```
 
