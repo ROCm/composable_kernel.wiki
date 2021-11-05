@@ -40,7 +40,7 @@ cmake                                                                           
 ./example/gemm_xdl.sh 0 0 5
 ```
 
-Result (clocked at 1087Mhz, 133.5TF/s)
+Result (clock: 1087Mhz, Peak FP16: 133.5TFlops)
 ```
 a_m_k: dim 2, lengths {3840, 4096}, strides {4096, 1}
 b_k_n: dim 2, lengths {4096, 4096}, strides {1, 4096}
