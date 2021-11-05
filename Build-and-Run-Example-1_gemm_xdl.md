@@ -23,13 +23,12 @@ mkdir build && cd build
 
 ```bash
 # Need to Specify target ID, example below is gfx908
-cmake                                                                                                                                                                                                                                         \
--D BUILD_DEV=OFF                                                                                                                               \
--D CMAKE_BUILD_TYPE=Release                                                                                                                    \
+cmake                                                                  \
+-D BUILD_DEV=OFF                                                       \
+-D CMAKE_BUILD_TYPE=Release                                            \
 -D CMAKE_CXX_FLAGS="-DCK_AMD_GPU_GFX908 --amdgpu-target=gfx908 -O3 "   \
--D CMAKE_CXX_COMPILER=/opt/rocm/bin/hipcc                                                                                                      \
--D CMAKE_PREFIX_PATH=/opt/rocm                                                                                                                 \
--D CMAKE_VERBOSE_MAKEFILE:BOOL=ON                                                                                                              \
+-D CMAKE_CXX_COMPILER=/opt/rocm/bin/hipcc                              \
+-D CMAKE_PREFIX_PATH=/opt/rocm                                         \
 ..
 ```
 
