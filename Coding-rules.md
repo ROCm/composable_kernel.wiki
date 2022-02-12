@@ -1,0 +1,1 @@
+* only ```index_t``` and ```long_index_t``` should be used for index calculation, ```int``` or ```long``` is not allowed
