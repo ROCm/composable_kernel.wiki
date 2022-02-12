@@ -5,3 +5,6 @@
    * Use ```void function_name()```
    * ```class_member_```
    * ```local_variable```
+
+
+* Must add bracket for all ```if``` and ```else```
