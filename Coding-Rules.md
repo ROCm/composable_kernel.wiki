@@ -1,6 +1,8 @@
 # code review
 * For a review comment, only the original reviewer can "resolve" it.
-* If a PR is merged before all comments are resolved, an post-merge issue need to be created and refer to all unaddressed comments.
+* If a PR is merged before all comments are resolved
+   * A post-merge issue need to be created to track all unaddressed comments.
+   * PR author need to reuse the same PR branch to address all unaddressed comments, so all history of conversation are kept.
 
 # coding style
 * only ```index_t``` and ```long_index_t``` should be used for index calculation in GPU code, ```int``` or ```long``` is not allowed
