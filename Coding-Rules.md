@@ -1,7 +1,7 @@
 # Code Review
 * For a review comment, only the original reviewer can "resolve" it.
 * If a PR is merged before all comments are resolved
-   * A post-merge issue need to be created to track all unaddressed comments.
+   * A post-merge issue need to be created to track that PR and all unaddressed comments.
 
 # Coding Style
 * only ```index_t``` and ```long_index_t``` should be used for index calculation in GPU code, ```int``` or ```long``` is not allowed
