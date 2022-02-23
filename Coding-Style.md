@@ -4,9 +4,9 @@
    * Class member variable: ```class_member_```
    * Template argument: ```TemplateArgument```
    * Function: ```void function_name()```
-   * Local variable: ```local_variable```
+   * Local variable: ```local_variable_name``` or ```localVariableName```
    * Compiler time constant: ```kConstant``` ???
-   * pointer: ```p_pointer```
+   * pointer: ```p_pointer_name``` or ```pPointerName```
 
 # Integer Type
   * For index, only opaque type ```index_t``` and ```long_index_t``` should be used, concrete integer type like ```int```, ```int32_t```, ```long``` is not allowed
