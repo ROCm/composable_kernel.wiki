@@ -1,6 +1,6 @@
 # Integer type
-  * only ```index_t``` and ```long_index_t``` should be used for index calculation in GPU code, ```int``` or ```long``` is not allowed
-  * if integer is used as tensor data, then use ```int32_t``` or```uint32_t``` instead of ```int``` or ```unsigned```
+  * For index, only opaque type ```index_t``` and ```long_index_t``` should be used, concrete integer type like ```int```, ```int32_t```, ```long``` is not allowed
+  * If tensor data that is integer type, only concrete type like ```int32_t```, ```uint32_t```, ```int64_t``` are allow. Also, use ```int32_t``` instead of ```int```, use ```uint32_t``` instead of ```unsigned```
 
 # Naming style
 ## General
