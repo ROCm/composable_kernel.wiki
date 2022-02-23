@@ -13,4 +13,4 @@
    * pointer: ```p_pointer```
 
 # Misc
- *  Must add bracket for all ```if``` and ```else```
+ *  Must add bracket for all ```if```/```else```, ```switch```/```case```
