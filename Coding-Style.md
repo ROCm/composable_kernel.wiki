@@ -4,7 +4,7 @@
 
 # Naming style
    * Class: ```ClassName```
-   * Class member function: ```MemberFunctionName()```
+   * Class member function: ```void MemberFunctionName()```
    * Class member variable: ```class_member_```
    * Template argument: ```TemplateArgument```
    * Function: ```void function_name()```
