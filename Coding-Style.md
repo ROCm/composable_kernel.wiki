@@ -3,7 +3,6 @@
   * If tensor data that is integer type, only concrete type like ```int32_t```, ```uint32_t```, ```int64_t``` are allow. Also, use ```int32_t``` instead of ```int```, use ```uint32_t``` instead of ```unsigned```
 
 # Naming style
-## General
    * Class: ```ClassName```
    * Class member function: ```MemberFunctionName()```
    * Class member variable: ```class_member_```
