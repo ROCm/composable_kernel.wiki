@@ -4,15 +4,14 @@
 
 # Naming style
 ## General
-   * Use camel case for all Classes, member function, Template argument. ```NameForClass```
-   * Use ```void function_name()```
-   * ```class_member_```
-   * ```local_variable```
-## 
-   * compiler time constant: ???
+   * Class: ```ClassName```
+   * Class member function: ```MemberFunctionName()```
+   * Class member variable: ```class_member_```
+   * Template argument: ```TemplateArgument```
+   * Function: ```void function_name()```
+   * Local variable: ```local_variable```
+   * Compiler time constant: ```kConstant``` ???
    * pointer: ```p_pointer```
-   * class member variable: ``class_member_variable_```
-
 
 # Misc
  *  Must add bracket for all ```if``` and ```else```
