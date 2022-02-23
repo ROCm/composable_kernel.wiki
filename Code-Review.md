@@ -1,8 +1,8 @@
 # Development process
 * Before task start
-  * Assign reviewer
+  * Assign a reviewer
   * Decide whether to add unit test
-* CI need to pass before review
+* PR need to pass CI, before signaled as ready for review
 * PR review process
   * Developer signal PR is ready
   * Set up a meeting with reviewer if there is disagreement
