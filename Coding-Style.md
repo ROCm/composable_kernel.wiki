@@ -1,8 +1,4 @@
-# Integer type
-  * For index, only opaque type ```index_t``` and ```long_index_t``` should be used, concrete integer type like ```int```, ```int32_t```, ```long``` is not allowed
-  * If tensor data that is integer type, only concrete type like ```int32_t```, ```uint32_t```, ```int64_t``` are allow. Also, use ```int32_t``` instead of ```int```, use ```uint32_t``` instead of ```unsigned```
-
-# Naming style
+# Naming Style
    * Class: ```ClassName```
    * Class member function: ```void MemberFunctionName()```
    * Class member variable: ```class_member_```
@@ -11,6 +7,16 @@
    * Local variable: ```local_variable```
    * Compiler time constant: ```kConstant``` ???
    * pointer: ```p_pointer```
+
+# Integer Type
+  * For index, only opaque type ```index_t``` and ```long_index_t``` should be used, concrete integer type like ```int```, ```int32_t```, ```long``` is not allowed
+  * If tensor data that is integer type, only concrete type like ```int32_t```, ```uint32_t```, ```int64_t``` are allow. Also, use ```int32_t``` instead of ```int```, use ```uint32_t``` instead of ```unsigned```
+
+# Tensor Descriptor
+  * A tensor descriptor must clearly indicate:
+    * Each dimension of tensor in the correct order
+    * The scope of the tensor: grid/block/wave/thread level
+    * For example, for grid level input image tensor ```In[N, C, Hi, Wi]``` should be declared as ```const InGridDescriptor_N_C_Hi_Wi in_grid_desc_n_c_hi_wi``` 
 
 # Misc
  *  Must add bracket for all ```if```/```else```, ```switch```/```case```
