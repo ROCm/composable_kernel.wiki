@@ -21,4 +21,4 @@
 
 # Misc
  * Must add bracket for all ```if```/```else```, ```switch```/```case```
- * ```xs``` means "a container of x object```, not "number of x objects" 
+ * ```xs``` means "a container of x object", not "number of x objects" 
