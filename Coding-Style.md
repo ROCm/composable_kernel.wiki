@@ -4,6 +4,7 @@
    * Class member variable: ```class_member_```
    * Template argument: ```TemplateArgument```
    * Function: ```void function_name()```
+   * Function arguement: ```function_argument_name``` or ```functionArgumentName```
    * Local variable: ```local_variable_name``` or ```localVariableName```
    * Compiler time constant: ```kConstant``` ???
    * pointer: ```p_pointer_name``` or ```pPointerName```
@@ -19,4 +20,5 @@
     * For example, for grid level input image tensor ```In[N, C, Hi, Wi]``` should be declared as ```const InGridDescriptor_N_C_Hi_Wi in_grid_desc_n_c_hi_wi``` 
 
 # Misc
- *  Must add bracket for all ```if```/```else```, ```switch```/```case```
+ * Must add bracket for all ```if```/```else```, ```switch```/```case```
+ * ```xs``` means "a container of x object```, not "number of x objects" 
