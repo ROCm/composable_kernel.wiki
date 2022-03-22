@@ -13,6 +13,9 @@
   * For index, only opaque type ```index_t``` and ```long_index_t``` should be used, concrete integer type like ```int```, ```int32_t```, ```long``` is not allowed
   * If tensor data that is integer type, only concrete type like ```int32_t```, ```uint32_t```, ```int64_t``` are allow. Also, use ```int32_t``` instead of ```int```, use ```uint32_t``` instead of ```unsigned```
 
+# Enum
+   * Use enum class instead of enum 
+
 # Tensor Descriptor
   * A tensor descriptor must clearly indicate:
     * Each dimension of tensor in the correct order
