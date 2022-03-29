@@ -22,6 +22,9 @@
     * The scope of the tensor: grid/block/wave/thread level
     * For example, for grid level input image tensor ```In[N, C, Hi, Wi]``` should be declared as ```const InGridDescriptor_N_C_Hi_Wi in_grid_desc_n_c_hi_wi``` 
 
+# Type conversion
+  * Avoid explicit type conversion in GPU code
+
 # Misc
  * Must add bracket for all ```if```/```else```, ```switch```/```case```
  * ```xs``` means "a container of x object", not "number of x objects" 
