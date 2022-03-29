@@ -23,7 +23,7 @@
     * For example, for grid level input image tensor ```In[N, C, Hi, Wi]``` should be declared as ```const InGridDescriptor_N_C_Hi_Wi in_grid_desc_n_c_hi_wi``` 
 
 # Type conversion
-  * Avoid explicit type conversion in GPU code
+  * Avoid explicit type conversion in GPU code, use ```ck::type_convert``` for casting
 
 # Misc
  * Must add bracket for all ```if```/```else```, ```switch```/```case```
