@@ -25,6 +25,9 @@
 # Type conversion
   * Avoid explicit type conversion in GPU code, use ```ck::type_convert``` for casting
 
+# header file
+  * use ```#pragma once```
+
 # Misc
  * Must add bracket for all ```if```/```else```, ```switch```/```case```
  * ```xs``` means "a container of x object", not "number of x objects" 
