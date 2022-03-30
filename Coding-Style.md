@@ -25,8 +25,11 @@
 # Type conversion
   * Avoid explicit type conversion in GPU code, use ```ck::type_convert``` for casting
 
-# header file
-  * use ```#pragma once```
+# file
+  * use ```#pragma once``` in header files
+
+# git
+  * use ```git mv``` instead of ```mv``` to move files, to keep file history
 
 # Misc
  * Must add bracket for all ```if```/```else```, ```switch```/```case```
