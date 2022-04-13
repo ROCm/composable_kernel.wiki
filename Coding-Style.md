@@ -31,6 +31,10 @@
 # git
   * use ```git mv``` instead of ```mv``` to move files, to keep file history
 
+# External dependency
+  * It's ok for CPU code to have external dependency.
+  * For GPU code (used by function with ```__device__``` or ```__global__``` keyword), don't use external dependency like ```std```.
+
 # Misc
  * Must add bracket for all ```if```/```else```, ```switch```/```case```
  * ```xs``` means "a container of x object", not "number of x objects" 
