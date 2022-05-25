@@ -21,6 +21,9 @@
     * Each dimension of tensor in the correct order
     * The scope of the tensor: grid/block/wave/thread level
     * For example, for grid level input image tensor ```In[N, C, Hi, Wi]``` should be declared as ```const InGridDescriptor_N_C_Hi_Wi in_grid_desc_n_c_hi_wi``` 
+  * Use ```CamelCase``` for variables that describe the shape of tensor: ```NumOfDimension```, ```Length```, ```Stride```, ```GemmM```
+  * use ```xx_yy_zz``` or ```xxYyZz``` for index: ```i```, ```i_pad```, ```iPad```
+
 
 # Type conversion
   * Avoid explicit type conversion in GPU code, use ```ck::type_convert``` for casting
